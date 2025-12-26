@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Filter Functions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            background: #f9f9f9;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        .filter-demo {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin: 20px 0;
+            background: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .filter-demo img {
+            max-width: 300px;
+            border-radius: 8px;
+        }
+
+        code {
+            font-family: monospace, monospace;
+            background: rgba(115, 125, 140, .17);
+            border-radius: 3px;
+            font-size: .9em;
+            letter-spacing: -.5px;
+            padding: 4px 6px;
+            color: #d63384;
+            word-wrap: break-word;
+        }
+
+        @media (max-width: 600px) {
+            .filter-demo {
+                display: block;
+            }
+
+            code {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>CSS Filter Function Demo</h1>
+
+<!-- Drop Shadow -->
+<h2>1. Drop Shadow</h2>
+<p>Adds shadow</p>
+<div class="filter-demo">
+    <img src="cat-no-bg.png" style="filter: drop-shadow(2px 4px 8px #585858);" alt="Drop Shadow Demo">
+    <code>filter: drop-shadow(2px 4px 8px #585858);</code>
+</div>
+
+<!-- Blur -->
+<h2>2. Blur</h2>
+<p>Softens the image</p>
+<div class="filter-demo">
+    <img src="cat.webp" style="filter: blur(4px);" alt="Blur Demo">
+    <code>filter: blur(4px);</code>
+</div>
+
+<!-- Brightness -->
+<h2>3. Brightness</h2>
+<p>Adjusts lightness</p>
+<div class="filter-demo">
+    <img src="cat.webp" style="filter: brightness(150%);" alt="Brightness Demo">
+    <code>filter: brightness(150%);</code>
+</div>
+
+<!-- Contrast -->
+<h2>4. Contrast</h2>
+<p>Boosts contrast</p>
+<div class="filter-demo">
+    <img src="cat.webp" style="filter: contrast(200%);" alt="Contrast Demo">
+    <code>filter: contrast(200%);</code>
+</div>
+
+<!-- Grayscale -->
+<h2>5. Grayscale</h2>
+<p>Converts to grayscale</p>
+<div class="filter-demo">
+    <img src="cat.webp" style="filter: grayscale(100%);" alt="Grayscale Demo">
+    <code>filter: grayscale(100%);</code>
+</div>
+
+<!-- Sepia -->
+<h2>6. Sepia</h2>
+<p>Warm, vintage tone</p>
+<div class="filter-demo">
+    <img src="cat.webp" style="filter: sepia(80%);" alt="Sepia Demo">
+    <code>filter: sepia(80%);</code>
+</div>
+
+<!-- Invert -->
+<h2>7. Invert</h2>
+<p>Inverts colors</p>
+<div class="filter-demo">
+    <img src="cat.webp" style="filter: invert(100%);" alt="Invert Demo">
+    <code>filter: invert(100%);</code>
+</div>
+
+<!-- Saturate -->
+<h2>8. Saturate</h2>
+<p>Boosts color intensity</p>
+<div class="filter-demo">
+    <img src="cat.webp" style="filter: saturate(200%);" alt="Saturate Demo">
+    <code>filter: saturate(200%);</code>
+</div>
+
+<!-- Hue Rotate -->
+<h2>9. Hue Rotate</h2>
+<p>Shifts colors around the wheel</p>
+<div class="filter-demo">
+    <img src="cat.webp" style="filter: hue-rotate(120deg);" alt="Hue Rotate Demo">
+    <code>filter: hue-rotate(120deg);</code>
+</div>
+
+<!-- Opacity -->
+<h2>10. Opacity</h2>
+<p>Semi-transparent</p>
+<div class="filter-demo">
+    <img src="cat.webp" style="filter: opacity(50%);" alt="Opacity Demo">
+    <code>filter: opacity(50%);</code>
+</div>
+
+<!-- Bonus -->
+<h2>Bonus tip: </h2>
+<p>You can combine multiple filters for unique effects. For example:</p>
+<div class="filter-demo">
+    <img src="cat.webp" style="filter: grayscale(50%) contrast(120%) blur(2px);" alt="Bonus Demo">
+    <code>filter: grayscale(50%) contrast(120%) blur(2px);</code>
+</div>
+
+<div>
+    Based on this article <a href="https://markodenic.tech/css-is-the-new-photoshop/">CSS Filter Functions</a>. Source Code on
+    <a href="https://github.com/markodenic/css-filter-functions-demo">GitHub</a>. Photo used in this demo is by <a
+    href="https://unsplash.com/photos/KFIjzXYg1RM">Jeremy Bishop</a>.
+</div>
+
+</body>
+</html>
